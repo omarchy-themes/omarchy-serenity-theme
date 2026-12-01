@@ -47,4 +47,3 @@ To use the theme, you need [Omarchy](https://omarchy.org/).
 ```bash
 omarchy-theme-install https://github.com/omarchy-themes/omarchy-tranquility-theme
 ```
-

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Sync issue and pull request templates with the latest standard (#10).
+
 ## [0.2.0] - 2026-05-29
 
 ### Changed
